@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "baseUrl": "https://cdn.jsdelivr.net/gh/RootTwoLabs/wishbutler-holiday-data@main/data",
-  "generatedAt": "2026-11-01T13:55:51.574Z",
+  "generatedAt": "2026-12-01T20:57:53.802Z",
   "countries": [
     {
       "code": "AD",
@@ -388,9 +388,9 @@
     },
     {
       "code": "BJ",
-      "version": 28,
-      "package": "packages/BJ/v28/package.json",
-      "sizeBytes": 332759,
+      "version": 29,
+      "package": "packages/BJ/v29/package.json",
+      "sizeBytes": 294431,
       "locales": [
         "da",
         "de",
@@ -708,9 +708,9 @@
     },
     {
       "code": "CL",
-      "version": 34,
-      "package": "packages/CL/v34/package.json",
-      "sizeBytes": 332601,
+      "version": 35,
+      "package": "packages/CL/v35/package.json",
+      "sizeBytes": 333700,
       "locales": [
         "da",
         "de",
@@ -972,9 +972,9 @@
     },
     {
       "code": "DO",
-      "version": 27,
-      "package": "packages/DO/v27/package.json",
-      "sizeBytes": 210329,
+      "version": 28,
+      "package": "packages/DO/v28/package.json",
+      "sizeBytes": 211065,
       "locales": [
         "da",
         "de",
@@ -1265,9 +1265,9 @@
     },
     {
       "code": "GD",
-      "version": 26,
-      "package": "packages/GD/v26/package.json",
-      "sizeBytes": 278897,
+      "version": 27,
+      "package": "packages/GD/v27/package.json",
+      "sizeBytes": 279086,
       "locales": [
         "da",
         "de",
@@ -1294,9 +1294,9 @@
     },
     {
       "code": "GE",
-      "version": 29,
-      "package": "packages/GE/v29/package.json",
-      "sizeBytes": 196767,
+      "version": 30,
+      "package": "packages/GE/v30/package.json",
+      "sizeBytes": 197415,
       "locales": [
         "da",
         "de",
@@ -1382,9 +1382,9 @@
     },
     {
       "code": "GI",
-      "version": 26,
-      "package": "packages/GI/v26/package.json",
-      "sizeBytes": 178339,
+      "version": 27,
+      "package": "packages/GI/v27/package.json",
+      "sizeBytes": 175114,
       "locales": [
         "da",
         "de",
@@ -2384,9 +2384,9 @@
     },
     {
       "code": "MN",
-      "version": 23,
-      "package": "packages/MN/v23/package.json",
-      "sizeBytes": 66242,
+      "version": 24,
+      "package": "packages/MN/v24/package.json",
+      "sizeBytes": 68782,
       "locales": [
         "da",
         "de",
@@ -2414,9 +2414,9 @@
     },
     {
       "code": "MS",
-      "version": 26,
-      "package": "packages/MS/v26/package.json",
-      "sizeBytes": 211187,
+      "version": 27,
+      "package": "packages/MS/v27/package.json",
+      "sizeBytes": 211784,
       "locales": [
         "da",
         "de",
@@ -2618,9 +2618,9 @@
     },
     {
       "code": "NI",
-      "version": 31,
-      "package": "packages/NI/v31/package.json",
-      "sizeBytes": 175331,
+      "version": 32,
+      "package": "packages/NI/v32/package.json",
+      "sizeBytes": 244090,
       "locales": [
         "da",
         "de",
@@ -2792,9 +2792,9 @@
     },
     {
       "code": "PG",
-      "version": 27,
-      "package": "packages/PG/v27/package.json",
-      "sizeBytes": 232985,
+      "version": 28,
+      "package": "packages/PG/v28/package.json",
+      "sizeBytes": 231500,
       "locales": [
         "da",
         "de",
@@ -3289,9 +3289,9 @@
     },
     {
       "code": "SV",
-      "version": 32,
-      "package": "packages/SV/v32/package.json",
-      "sizeBytes": 171869,
+      "version": 33,
+      "package": "packages/SV/v33/package.json",
+      "sizeBytes": 227527,
       "locales": [
         "da",
         "de",
